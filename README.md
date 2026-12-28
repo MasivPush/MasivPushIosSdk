@@ -24,7 +24,7 @@ MasivPushIosSdk está disponible a través de [CocoaPods](https://cocoapods.org)
 ### Opción 2. Swift Package Manager
 1. Abra su proyecto en Xcode y navegue hasta la configuración del proyecto > Package Dependencies y presione el botón +.
 
-2. Ingrese la URL del paquete: https://dev.azure.com/masivPublicSdks/MasivPushSdks/_git/MasivPushIosSdk
+2. Ingrese la URL del paquete: https://github.com/MasivPush/MasivPushIosSdk
 
 3. Establezca la regla de dependencia en: Exact Version 2.0.2
 Haga clic en Agregar paquete.
