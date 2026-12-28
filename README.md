@@ -19,7 +19,7 @@ MasivPushIosSdk está disponible a través de [CocoaPods](https://cocoapods.org)
   ``` cmd
   pod update
   ```
-- Para asegurarse que tiene el SDK de Masiv, dentro del proyecto en la sección de **Pods/Development Pods** tiene que estar la librería **[MasivPushIosSdk](https://dev.azure.com/masivPublicSdks/MasivPushSdks/_git/MasivPushIosSdk)**.
+- Para asegurarse que tiene el SDK de Masiv, dentro del proyecto en la sección de **Pods/Development Pods** tiene que estar la librería **[MasivPushIosSdk](https://github.com/MasivPush/MasivPushIosSdk)**.
 
 ### Opción 2. Swift Package Manager
 1. Abra su proyecto en Xcode y navegue hasta la configuración del proyecto > Package Dependencies y presione el botón +.
