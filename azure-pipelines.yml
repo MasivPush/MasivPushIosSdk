@@ -1,0 +1,59 @@
+# Xcode
+# Build, test, and archive an Xcode workspace on macOS.
+# Add steps that install certificates, test, sign, and distribute an app, save build artifacts, and more:
+# https://docs.microsoft.com/azure/devops/pipelines/languages/xcode
+
+trigger:
+- main
+
+pool:
+  vmImage: 'macos-latest'
+
+steps:
+- task: InstallAppleCertificate@2
+  inputs:
+    certSecureFile: 'Certificados apple.p12'
+    certPwd: '$(P12password)'
+    keychain: 'temp'
+- task: PowerShell@2
+  displayName: "Installing Sonnar"
+  inputs:
+    targetType: 'inline'
+    script: |
+      /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+      brew install sonar
+      brew install sonar-scanner
+      sonar-scanner -h
+- task: PowerShell@2
+  inputs:
+    targetType: 'inline'
+    script: |
+      sudo curl -O https://sonarcloud.io/static/cpp/build-wrapper-macosx-x86.zip
+      sudo unzip build-wrapper-macosx-x86.zip
+      ls build-wrapper-macosx-x86
+
+- task: Xcode@5
+  inputs:
+    actions: 'build'
+    scheme: ''
+    sdk: 'iphoneos'
+    configuration: 'Release'
+    xcWorkspacePath: '**/*.xcodeproj/project.xcworkspace'
+    xcodeVersion: 'default' # Options: 8, 9, 10, 11, 12, default, specifyPath
+    
+- task: PowerShell@2
+  displayName: "set enviroment Sonnar"
+  inputs:
+    targetType: 'inline'
+    script: |
+      touch ~/.bash_profile
+      echo "
+        PERFLOG_LOCATION_SETTING=RUNNER_PERFLOG
+        POWERSHELL_DISTRIBUTION_CHANNEL=Azure-DevOps-macos11
+        export SONAR_HOME=/usr/local/Cellar/sonar-scanner/{version}/libexec 
+        export SONAR=$SONAR_HOME/bin
+        export BUILD_WRAPPER=build-wrapper-macosx-x86
+        export PATH=${PATH}:SONAR:BUILD_WRAPPER
+      " >> ~/.bash_profile
+      sudo build-wrapper-macosx-x86/build-wrapper-macosx-x86 --out-dir build_wrapper_output_directory xcodebuild clean build
+      ls build_wrapper_output_directory

@@ -1,0 +1,14 @@
+{
+  'version': 0,
+  'use-external-names': 'false',
+  'case-sensitive': 'false',
+  'roots': [{
+    'type': 'directory',
+    'name': "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/derived_data/Build/Products/Debug-iphoneos/MasivPushIosSdk.framework/Modules"
+    'contents': [{
+      'type': 'file',
+      'name': "module.modulemap",
+      'external-contents': "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/derived_data/Build/Intermediates.noindex/MasivPushIosSdk.build/Debug-iphoneos/MasivPushIosSdk.build/unextended-module.modulemap",
+    }]
+  }]
+}

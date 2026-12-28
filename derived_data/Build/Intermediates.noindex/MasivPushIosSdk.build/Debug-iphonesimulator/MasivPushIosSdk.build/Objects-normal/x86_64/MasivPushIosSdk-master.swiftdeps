@@ -1,0 +1,26 @@
+version: "Apple Swift version 5.5.2 (swiftlang-1300.0.47.5 clang-1300.0.29.30)"
+options: "b34732b211829eb4c137744dab63d5cd4a550c81b62a858e93bde3863829526c"
+build_start_time: [1657572228, 469449043]
+build_end_time: [1657572237, 273983001]
+inputs:
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Business/Services/CellphoneService.swift": [1654117241, 353437900]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Business/Services/EventService.swift": [1657571930, 757147312]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Business/Services/LocationService.swift": [1646692942, 308300733]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Business/Services/MasivPushServices.swift": [1657571930, 757961273]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Business/Services/NotificationService.swift": [1657571930, 758778572]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Business/Services/RecipientIdService.swift": [1654117241, 358041286]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Business/Services/TokenService.swift": [1654117241, 358818531]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Domain/Enums/MasivEventType.swift": [1646692942, 309809446]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Domain/Enums/MasivPlatform.swift": [1646692942, 310061931]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Domain/MasivCellphone.swift": [1646692942, 310353279]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Domain/MasivEvent.swift": [1657571930, 760876417]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Domain/MasivNotification.swift": [1657571930, 761644840]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Domain/MasivPushResponse.swift": [1650988588, 807588100]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Domain/MasivRecipientId.swift": [1646692942, 311621189]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Domain/MasivToken.swift": [1646692942, 311977624]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Infrastructure/Clients/CellphoneClient.swift": [1654117241, 359704256]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Infrastructure/Clients/EventClient.swift": [1657571930, 762664794]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Infrastructure/Clients/HttpClient.swift": [1654117241, 361289501]
+  ? "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Infrastructure/Clients/RecipientIdClient.swift"
+  : [1654117241, 362129688]
+  "/Users/masiv/Documents/MasivianPush/MasivPublicSdks/MasivPushIosSdk/MasivPushIosSdk/Infrastructure/Clients/TokenClient.swift": [1654117241, 362861394]

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>10</integer>
+	<key>logs</key>
+	<dict>
+		<key>B98A44A0-E6E1-4669-941E-207E3BA8450A</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>B98A44A0-E6E1-4669-941E-207E3BA8450A.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>W</string>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>MasivPushIosSdk project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>MasivPushIosSdk</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project MasivPushIosSdk with scheme MasivPushIosSdk</string>
+			<key>timeStartedRecording</key>
+			<real>669316394.61581099</real>
+			<key>timeStoppedRecording</key>
+			<real>669316407.17547596</real>
+			<key>title</key>
+			<string>Building project MasivPushIosSdk with scheme MasivPushIosSdk</string>
+			<key>uniqueIdentifier</key>
+			<string>B98A44A0-E6E1-4669-941E-207E3BA8450A</string>
+		</dict>
+		<key>E496226C-0880-48D2-A2E3-0D69DB7703AF</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>E496226C-0880-48D2-A2E3-0D69DB7703AF.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>W</string>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>MasivPushIosSdk project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>MasivPushIosSdk</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project MasivPushIosSdk with scheme MasivPushIosSdk</string>
+			<key>timeStartedRecording</key>
+			<real>669316347.36101902</real>
+			<key>timeStoppedRecording</key>
+			<real>669316362.45969498</real>
+			<key>title</key>
+			<string>Building project MasivPushIosSdk with scheme MasivPushIosSdk</string>
+			<key>uniqueIdentifier</key>
+			<string>E496226C-0880-48D2-A2E3-0D69DB7703AF</string>
+		</dict>
+	</dict>
+</dict>
+</plist>
